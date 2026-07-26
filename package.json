@@ -58,7 +58,7 @@
   "dependencies": {
     "@ansible/ansible-ai-connect-chatbot": "^0.1.16",
     "@ansible/react-json-chart-builder": "3.0.0",
-    "@babel/core": "7.26.7",
+    "@babel/core": "7.29.6",
     "@babel/plugin-proposal-object-rest-spread": "7.20.7",
     "@babel/plugin-transform-class-properties": "^7.22.0",
     "@babel/preset-react": "7.26.3",
